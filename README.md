@@ -14,7 +14,7 @@ Quelques boissons d'exemple sont affichées au premier lancement. Les données r
 
 ## Technologies
 
-Next.js 16, React 19, TypeScript, Tailwind CSS 4, Zustand (données), Recharts (graphiques) et composants shadcn/ui.
+Next.js 16, React 19, TypeScript, Tailwind CSS 4, Zustand (données), Recharts (graphiques) et composants shadcn/ui. La base du prototype a été générée avec v0, l'outil de Vercel.
 
 ## Installation
 
